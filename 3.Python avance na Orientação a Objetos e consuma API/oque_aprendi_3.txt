@@ -1,0 +1,47 @@
+Aqui está um resumo dos tópicos ensinados nesta aula:
+Criamos a classe principal chamada ItemCardapio com um construtor que aceita os parâmetros nome e preço;
+
+Implementamos duas classes chamadas Bebida e Prato que herdam atributos e métodos da classe ItemCardapio, utilizando super() no construtor para aproveitar a estrutura da classe pai;
+
+Criamos objetos das classes Prato e Bebida, demonstrando como a herança pode ser utilizada para compartilhar funcionalidades entre diferentes tipos de itens de cardápio.
+
+
+
+Nesta aula:
+Criamos um método para adicionar itens ao cardápio e refatoramos a função para receber qualquer objeto que seja uma instância de ItemCardapio;
+
+Utilizamos o conceito de property para exibir o cardápio de cada restaurante, proporcionando uma visão clara dos itens disponíveis;
+
+Desenvolvemos o método abstrato chamado aplicar_desconto que permite aplicar descontos de forma flexível a diferentes tipos de itens no cardápio;
+
+Aplicamos um valor de desconto tanto em bebidas quanto em pratos, destacando o polimorfismo na prática, onde diferentes classes respondem ao mesmo método de maneiras distintas.
+
+
+Nesta aula:
+Exploramos o conceito fundamental de ambientes virtualizados no desenvolvimento de software, compreendendo sua importância para isolar e gerenciar dependências de projetos.
+
+Aprendemos a criar e ativar um ambiente virtual em nossa máquina utilizando a ferramenta venv, uma prática essencial para garantir a consistência do ambiente de desenvolvimento.
+
+Demonstramos os usos mais comuns de ambientes virtuais e destacamos a capacidade de isolar bibliotecas e pacotes específicos para cada projeto, evitando conflitos entre diferentes versões.
+
+Exploramos a criação e utilização de arquivos requirements.txt para documentar e compartilhar as dependências do projeto. Este arquivo se tornou uma ferramenta valiosa para reproduzir ambientes de desenvolvimento em diferentes máquinas, garantindo uniformidade no processo de implementação.
+
+Reforçamos a importância da virtualização no desenvolvimento diário, lembrando que a criação e ativação de ambientes virtuais são passos fundamentais antes de iniciar qualquer atividade de codificação. Essa prática contribui para ambientes mais estáveis, colaborativos e consistentes em projetos Python.
+
+
+Nesta aula:
+Exploramos o conceito de API (Interface de Programação de Aplicações) e compreendemos seu funcionamento como uma ponte entre diferentes sistemas, permitindo a comunicação e o compartilhamento de dados.
+
+Utilizamos o módulo requests em Python para realizar requisições a APIs, aprendendo como obter dados de serviços externos e integrá-los em nossos programas.
+
+Praticamos o processo de fazer requisições a uma API de restaurantes, utilizando o módulo requests para receber informações sobre cada estabelecimento em formato JSON.
+
+Aprendemos a salvar os dados recebidos da API em arquivos JSON, permitindo-nos armazenar localmente as informações dos restaurantes para uso futuro.
+
+Demonstramos como criar nossos próprios arquivos JSON, proporcionando uma compreensão prática de como estruturar e organizar dados em um formato legível e interoperável.
+
+
+
+
+
+

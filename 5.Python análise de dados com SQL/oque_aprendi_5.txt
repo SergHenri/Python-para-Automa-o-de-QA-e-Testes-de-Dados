@@ -1,0 +1,36 @@
+Python análise de dados com SQL
+
+Nessa aula, você aprendeu a:
+Listar as ferramentas úteis para integrar o Python e SQL;
+Compreender os dados e o tipo de informação fornecida neles;
+Identificar SQL e suas cláusulas;
+Diferenciar o SQLite de outros tipos de SGBDs; e
+Inserir tabelas no banco com to_sql.
+
+Nessa aula, você aprendeu a:
+Selecionar dados específicos dentro de uma tabela;
+Aplicar funções de agregação em uma consulta;
+Construir consultas que relacionam duas tabelas; e
+Criar visualizações úteis para a análise.
+
+
+Nessa aula, você aprendeu a:
+Identificar os tipos de dados que estão sendo trabalhados;
+Coletar informações específicas de uma data;
+Filtrar dados a partir de um período do tempo; e
+Listar as funções de agregação do SQLite.
+
+
+Nessa aula, você aprendeu a:
+Verificar a necessidade de uma ação na empresa;
+Filtrar dados por estado;
+Unir tabelas com JOIN;
+Auxiliar na tomada de decisão com base em consulta e análise dados; e
+Definir outras formas de conexões do Python com diferentes SGBDs.
+
+
+
+
+
+
+

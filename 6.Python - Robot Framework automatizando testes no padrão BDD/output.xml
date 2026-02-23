@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.1 on win32)" generated="2026-02-22T20:38:41.323533" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Erro" source="C:\Users\shlim\Documents\Documentos\ALURA\Python para Automação de QA e Testes de Dados\6.Python - Robot Framework automatizando testes no padrão BDD\test_erro.robot">
+<test id="s1-t1" name="Verificar se quando um campo obrigatório não for preenchido corretamente o sistema exibe uma mensagem de campo obrigatório" line="17">
+<kw name="Dado que eu acesse o organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-22T20:38:41.624835" level="INFO">Opening browser 'Chrome' to base url 'http://localhost:3000/'.</msg>
+<arg>url=http://localhost:3000/</arg>
+<arg>browser=Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-22T20:38:41.624648" elapsed="1.556890"/>
+</kw>
+<status status="PASS" start="2026-02-22T20:38:41.623752" elapsed="1.564293"/>
+</kw>
+<kw name="Quando clicar no botão criar cargo">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-22T20:38:43.190339" level="INFO">Clicking button 'id:form-botao'.</msg>
+<arg>${BOTAO_CARD}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-22T20:38:43.189649" elapsed="0.138372"/>
+</kw>
+<status status="PASS" start="2026-02-22T20:38:43.189042" elapsed="0.139323"/>
+</kw>
+<kw name="Sistema retorno uma mensagem de campo obrigatório">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-02-22T20:38:43.353639" level="INFO">Element 'id:form-nome-erro' is displayed.</msg>
+<arg>id:form-nome-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-22T20:38:43.329757" elapsed="0.024411"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-02-22T20:38:43.378604" level="INFO">Element 'id:form-cargo-erro' is displayed.</msg>
+<arg>id:form-cargo-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-22T20:38:43.354966" elapsed="0.023746"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-02-22T20:38:43.396287" level="INFO">Element 'id:form-times-erro' is displayed.</msg>
+<arg>id:form-times-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-22T20:38:43.378889" elapsed="0.017484"/>
+</kw>
+<status status="PASS" start="2026-02-22T20:38:43.329152" elapsed="0.067302"/>
+</kw>
+<kw name="Fechamento do navegador encerrando o teste" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-22T20:38:43.397245" elapsed="2.280222"/>
+</kw>
+<status status="PASS" start="2026-02-22T20:38:43.396940" elapsed="2.280701"/>
+</kw>
+<status status="PASS" start="2026-02-22T20:38:41.623063" elapsed="4.054948"/>
+</test>
+<status status="PASS" start="2026-02-22T20:38:41.325042" elapsed="4.354581"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Erro" id="s1" pass="1" fail="0" skip="0">Test Erro</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
